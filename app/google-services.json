@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "158781209261",
+    "project_id": "solvingy-a2522",
+    "storage_bucket": "solvingy-a2522.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:158781209261:android:937420f5ac503192f8a424",
+        "android_client_info": {
+          "package_name": "com.example.humanai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLpWyxSPO0-QrbjFFOIASYisaF7FTSOjU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
