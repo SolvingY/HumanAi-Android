@@ -1,4 +1,4 @@
-package com.example.humanai
+package com.solving.humanai
 
 import android.os.Bundle
 import android.view.ViewGroup
@@ -11,7 +11,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.viewinterop.AndroidView
-import com.example.humanai.ui.theme.HumanAiTheme
+import com.solving.humanai.ui.theme.HumanAiTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

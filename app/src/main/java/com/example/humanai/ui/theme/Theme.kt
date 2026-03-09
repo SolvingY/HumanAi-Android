@@ -1,4 +1,4 @@
-package com.example.humanai.ui.theme
+package com.solving.humanai.ui.theme
 
 import android.app.Activity
 import android.os.Build

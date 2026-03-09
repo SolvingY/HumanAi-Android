@@ -1,4 +1,4 @@
-package com.example.humanai
+package com.solving.humanai
 
 import org.junit.Test
 

@@ -1,4 +1,4 @@
-package com.example.humanai
+package com.solving.humanai
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -19,6 +19,6 @@ class ExampleInstrumentedTest {
     fun useAppContext() {
         // Context of the app under test.
         val appContext = InstrumentationRegistry.getInstrumentation().targetContext
-        assertEquals("com.example.humanai", appContext.packageName)
+        assertEquals("com.solving.humanai", appContext.packageName)
     }
 }

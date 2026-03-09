@@ -1,4 +1,4 @@
-package com.example.humanai
+package com.solving.humanai
 
 import android.app.NotificationChannel
 import android.app.NotificationManager
