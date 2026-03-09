@@ -28,7 +28,16 @@ class MainActivity : ComponentActivity() {
                                     ViewGroup.LayoutParams.MATCH_PARENT,
                                     ViewGroup.LayoutParams.MATCH_PARENT
                                 )
-                                webViewClient = WebViewClient()
+                                webViewClient = object : WebViewClient() {
+                                    override fun onPageFinished(view: android.webkit.WebView?, url: String?) {
+                                        super.onPageFinished(view, url)
+                                        com.google.firebase.messaging.FirebaseMessaging.getInstance().token
+                                            .addOnSuccessListener { token ->
+                                                android.util.Log.d("HUMANAI_TOKEN", token)
+                                                view?.evaluateJavascript("window.__FCM_TOKEN__ = '$token';", null)
+                                            }
+                                    }
+                                }
                                 settings.javaScriptEnabled = true
                                 settings.domStorageEnabled = true
                                 settings.databaseEnabled = true
@@ -39,13 +48,8 @@ class MainActivity : ComponentActivity() {
                                 setInitialScale(1)
                                 settings.userAgentString = "Mozilla/5.0 (Linux; Android 10; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36"
                                 loadUrl("https://solvingy.com/auth")
-                                com.google.firebase.messaging.FirebaseMessaging.getInstance().token
-                                    .addOnSuccessListener { token ->
-                                        android.util.Log.d("HUMANAI_TOKEN", "FULL_FCM_TOKEN:")
-                                        android.util.Log.d("HUMANAI_TOKEN", token)
-                                        evaluateJavascript("window.__FCM_TOKEN__ = '$token';", null)
+
                                     }
-                            }
 
                         }
                     )
