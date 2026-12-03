@@ -20,7 +20,6 @@ class MyFirebaseMessagingService : FirebaseMessagingService() {
 
     override fun onNewToken(token: String) {
         super.onNewToken(token)
-        Log.d(TAG, "New FCM token: $token")
         // Token refresh happens automatically —
         // the WebView bridge in MainActivity handles sending to Supabase
     }

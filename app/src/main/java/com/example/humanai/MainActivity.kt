@@ -37,7 +37,6 @@ class MainActivity : ComponentActivity() {
                                         super.onPageFinished(view, url)
                                         com.google.firebase.messaging.FirebaseMessaging.getInstance().token
                                             .addOnSuccessListener { token ->
-                                                android.util.Log.d("HUMANAI_TOKEN", token)
                                                 view?.evaluateJavascript("window.__FCM_TOKEN__ = '$token';", null)
                                             }
                                     }
